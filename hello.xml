@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 <hello>Different content on master</hello>
+=======
+<hello>Updated content on GitWork</hello>
+>>>>>>> Gitwork
